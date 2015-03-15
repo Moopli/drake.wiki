@@ -17,7 +17,7 @@ That brings us to our next point -- towns. Situating towns above ground is just 
  * Nuclear fallout, already done to death (or some other disaster -- Smaug, or cosmic rays, or alien space bats)
  * Incessant desert heat (would make for cool mechanics -- you have to get underground every now and then so you don't boil, and day-night mechanics would make for awesome planning)
  * Incessantly biting cold winds (again, forcing you underground)
- * loads and loads of raiding baddies (meaning more mobs to slay -- less story, more slashing, I say)
+ * loads and loads of raiding baddies (meaning more mobs to slay -- less story, more slashing, yay)
  * the dark miasma which corrupts all it touches for too long (again, great mechanic, we could have some sort of corruption which decays with time and causes mutations and stuff when too strong -- in terms of mutations, other roguelikes lead by example)
  * Matters of race -- dwarves live underground because they live underground. Night creatures hate the light. etc.
 
